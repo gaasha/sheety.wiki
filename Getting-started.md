@@ -25,3 +25,9 @@ The Editor also changes the first tick of that reference, damage reductions and 
 When ticks are red it means that damage is nulled on that tick. This can be due to a specific mechanic or a phase transition.
 ![image](https://user-images.githubusercontent.com/66143569/176777833-5993e2fb-0816-4a96-887a-2a3b8747d009.png) 
 <br>
+
+### Third Column: Rotation
+This is where you input your rotation. Colour references will appear to the left, showing when certain abilities are active.<br>
+These abilities are:
+![image](https://user-images.githubusercontent.com/66143569/176779287-71c810a9-ba62-4b0c-94bd-9f0ed18e31fc.png)<br>
+For example in the first image of this page Zerk was highlighted and an orange highlight appeared on the left side, showing the duration of Zerk.
