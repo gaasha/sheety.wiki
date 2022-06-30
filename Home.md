@@ -32,9 +32,15 @@ This is where you input your rotation. Colour references will appear to the left
 ![image](https://user-images.githubusercontent.com/66143569/176779287-71c810a9-ba62-4b0c-94bd-9f0ed18e31fc.png)<br>
 In this image `Zerk` is highlighted and an orange highlight appeared on the left side, showing the duration of Zerk.<br>
 This also happens the `Renewal` and `GBarge` timers.<br>
-Images will appear next to the rotation (right side) to show each ability.<br><br>
+Images will appear next to the rotation (right side) to show each ability. There are 5 columns of images for abilities, and a 6th column that displays stacks (Wen arrows, Exsanguinate and Incite Fear stacks).<br><br>
 ![image](https://user-images.githubusercontent.com/66143569/176779804-91e48f55-9874-4eb4-aacb-5a2eb81bb699.png)<br>
 
 ### Fifth and Sixth Columns: Adrenaline and Damage calculations
 Adrenaline is based on a priority system, where the adrenaline is calculated for every new input on that tick to prevent adrenaline overflow.<br>
 Damage calculations come from [Ability Damage Maths](https://docs.google.com/spreadsheets/d/1dqGWf8SAQZs-Iagg8Qn27r0OoqzWSytLgWxYTv9vud4) in the form of pre-stored calculations to save resources in both sheets.
+
+### Seventh Columns: Errors
+Errors will be shown for diverse reasons such as: needing to use Limitless, wrong ability name, insufficient adrenaline, casting abilities under their required adrenaline, GCD errors, cooldowns and so on.
+
+### Eighth Column: Cooldown Tracker
+Displays when an ability comes off cooldown so it can be used again.
