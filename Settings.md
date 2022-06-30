@@ -33,7 +33,7 @@
 ## Invention perks
     These perks go from Rank 0 to 4 except for Planted Feet.
 - <img src="https://runescape.wiki/images/thumb/Energising.png/25px-Energising.png?c1d4c" width="20" height="20"> <b>Energising:</b> diminishes the ability damage of Slice, Piercing Shot, and Wrack in return for increased adrenaline production
-- <img src=" "https://runescape.wiki/images/thumb/Invigorating.png/25px-Invigorating.png?a7f1c" width="20" height="20"> <b>Invigorating:</b> provides increased adrenaline gain with auto-attacks
+- <img src="https://runescape.wiki/images/thumb/Invigorating.png/25px-Invigorating.png?a7f1c" width="20" height="20"> <b>Invigorating:</b> provides increased adrenaline gain with auto-attacks
 - <img src="https://runescape.wiki/images/thumb/Caroming.png/25px-Caroming.png?3cbe9" width="20" height="20"> <b>Caroming:</b> causes the Chain and Ricochet (and their Greater ability variants) to hit 1 additional target per rank
 - <img src="https://runescape.wiki/images/Planted_Feet.png?09708" width="20" height="20"> <b>Planted Feet:</b> increases the duration of the Sunshine and Death's Swiftness by 25%
 
