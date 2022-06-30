@@ -1,5 +1,5 @@
 ## How can I get the sheety running? View Only / Requesting access
-- <b>Do not Request edit permissions.</b> Go to the top left corner and click: <b>File</b> → <b>Make a Copy</b>
+- <b>Do not Request edit permissions.</b> Go to the top left corner and click: <b>File → Make a Copy</b>
 - You need to be using your Gmail account to see this option
 - After making a copy you will be able to start using it
 
