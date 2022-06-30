@@ -11,7 +11,7 @@ To make your first rotation you may try to map already existing rotations from P
 Up to 5 abilities can be used every tick, and they have to be separated with ` + `:
 - `vuln + assault + escape` 
 
-- ## The Builder
+## The Builder
 Each column has a different use and a checkmark <img src="https://imgur.com/xi0u2IE.png" height="20" width="20"> that works as a toggle for its feature.<br>
 You may disable these checkboxes to improve the performance and loading times of the sheet.<br>
 
