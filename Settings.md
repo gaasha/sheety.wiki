@@ -52,7 +52,7 @@
 - <b>Jaws of the Abyss:</b> gives the player 2% additional adrenaline for each damaging basic melee ability per bleed damage over time on the target
 - <b>SGB: NPC size:</b> damage for SGB depends on the NPC size. Damage is stored for 3x3, 4x4, 5x5 and 5x5 blocking SGB
 - <b>Herald of Chaos:</b> set effect for the Vestments of havoc armour
-  - 2 pieces: using an ultimate ability (melee or defensive) returns 15% adrenaline over 18 seconds. If the effect is already active you get 20% instantly
+  - 2 pieces: using an ultimate ability returns 15% adrenaline over 18 seconds. If the effect is already active you get 20% instantly
   - 3 pieces: the duration of Berserk is extended by six seconds (10t)
   - 4 pieces: the player's maximum adrenaline is increased by 20%. This stacks with other relics and effects
 - <b>Greater Sunshine:</b> unlocks the Planted Feet effect without needing the perk (does not stack)
