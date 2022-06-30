@@ -93,7 +93,7 @@ This effect stacks with Natural Instinct and can be toggled in the Settings.<br>
   - Use <b>Equip GOP</b> and then Havoc or Smash
   - To stop using the GOP effect, use <b>Unequip GOP</b>
 
-This effect has an equipped and unequipped instance like Abyssal scourge.<br>
+This effect has an equipped and unequipped instance like Abyssal scourge.<br><br>
 <img src="https://i.imgur.com/zcvFh41.png">
 
 ## Ability search box
