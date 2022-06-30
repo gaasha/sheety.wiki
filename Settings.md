@@ -58,7 +58,7 @@
 - <b>Greater Sunshine:</b> unlocks the Planted Feet effect without needing the perk (does not stack)
 - <b>Greater Death's Swiftness:</b> unlocks the Planted Feet effect without needing the perk (does not stack)
 
-## Export destination / Import location<br>
+## Export/Import<br>
     These options are related to exporting rotations to another spreadsheet.
     This can be used to showcase rotations on the same page.
 - <b>Spreadsheet Link:</b> this is the destination spreadsheet, where the rotation is going to be exported
