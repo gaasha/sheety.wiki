@@ -43,4 +43,5 @@ Damage calculations come from [Ability Damage Maths](https://docs.google.com/spr
 Errors will be shown for diverse reasons such as: needing to use Limitless, wrong ability name, insufficient adrenaline, casting abilities under their required adrenaline, GCD errors, cooldowns and so on.
 
 ### Eighth Column: Cooldown Tracker
-Displays when an ability comes off cooldown so it can be used again.
+Displays when an ability comes off cooldown so it can be used again.<br>
+![image](https://user-images.githubusercontent.com/66143569/176781441-9a944bbc-7e13-477a-8642-4d27b8cbfe24.png)
