@@ -1,1 +1,1 @@
-Welcome to the sheety wiki!
+Welcome to the Sheety wiki!
