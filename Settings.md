@@ -1,7 +1,12 @@
 ## Template
 - <b>Rotation Name:</b> if you save a rotation it will use the sheet name
 - <b>Combat style:</b> changes some damage calculations (for example SGB)
-- <b>Template:</b> the Reference Editor can be used to store templates. These define text references, starting tick, boss, damage reductions
+- <b>Template:</b> can be stored by using the Reference Editor. These define text references, starting tick, boss and damage reductions. Some useful templates available are:
+  - Default: starting tick -23, damage is nulled until tick 0
+  - Blank: starting tick defined by the user, text references can be written on the side
+  - Vorago templates (all phase 3, phase 5, Bring Him Down and Hard Mode)
+  - Raksha Phase 1 and 4
+  - Solak Core
 - <b>Cumulative Damage:</b> can be enabled to check damage at certain points during a rotation
 
 ## Builder
