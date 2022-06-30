@@ -13,7 +13,7 @@ If this explanation wasn't enough, you can visit [Google's Developers](https://d
 ## Damage modifiers (Vulnerability, damage reductions)
 - All available damage modifiers can be found in your settings
 - Some modifiers like Vulnerability are enabled by default and at all times
-- To change boss-related damage reductions you can go to the *Reference Editor* tab and edit/create a reference
+- To change boss-related damage reductions you can go to the Reference Editor tab and edit/create a reference
 - Sheety's damage comes from a pre-stored database and we assume some settings like perks, armour and weapons to consume less resources
 
 For the full list of settings go to [Ability Damage Maths](https://docs.google.com/spreadsheets/d/1dqGWf8SAQZs-Iagg8Qn27r0OoqzWSytLgWxYTv9vud4)
