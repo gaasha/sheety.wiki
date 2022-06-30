@@ -58,4 +58,3 @@
 - <b>Sheet name:</b> select the 'sheet name' (tab) within the selected spreadsheet.<br>
 - <b>Copy to cell:</b> the rotation is going to be exported to this cell. It's recommended to start the first export on A1<br>
  - The export cell is automatically updated with the next recommended cell after a successful export<br>
-<br>
