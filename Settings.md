@@ -48,7 +48,7 @@
 - <img src="https://runescape.wiki/images/Igneous_Kal-Zuk.png?4eec1" width="20" height="20"> <b>Igneous Capes:</b> enables the respective effects for Overpower/Omnipower/Deadshot
 - <img src="https://runescape.wiki/images/Dark_Shard_of_Leng.png?c05f2" width="20" height="20"> <b>Leng Set bonus:</b> Hurricane and Destroy no longer share cooldown
 - <img src="https://runescape.wiki/images/Kerapac%27s_wrist_wraps.png?382df" width="20" height="20"> <b>Kerapac's wrist wraps:</b> using `Dragon Breath` before `Combust` will give it 25% more damage and hit in one ticke
-- <img src="https://runescape.wiki/images/Masterwork_Spear_of_Annihilation.png?48a1a" width="20" height="20"> <b>Masterwork Spear:</b> melee bleed abilities have their duration extended. Does not affect Greater Barge damage over time
+- <img src="https://runescape.wiki/images/Masterwork_Spear_of_Annihilation.png?48a1a" width="20" height="20"> <b>Masterwork Spear:</b> melee bleed abilities have their durations extended. Does not affect GBarge damage over time
 - <img src="https://runescape.wiki/images/Jaws_of_the_Abyss.png?9f17a" width="20" height="20"> <b>Jaws of the Abyss:</b> gives 2% additional adrenaline on each damaging basic melee ability per bleed active on the target
 - <img src="https://cdn.discordapp.com/emojis/636409607564296204.png?v1" width="20" height="20"> <b>SGB: NPC size:</b> damage for SGB depends on the NPC size. Damage is stored for 3x3, 4x4, 5x5 and 5x5 blocking SGB
 - <img src="https://runescape.wiki/images/Zamorak_chathead.png?24977" width="20" height="20"> <b>Herald of Chaos:</b> set effect for the Vestments of havoc armour
