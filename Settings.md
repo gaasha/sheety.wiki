@@ -1,10 +1,10 @@
-## Template<br>
+## Template
 - <b>Rotation Name:</b> if you save a rotation it will use the sheet name.<br>
 - <b>Combat style:</b> changes some damage calculations (for example SGB).<br>
 - <b>Template:</b> the Reference Editor can be used to store templates. These define text references, starting tick, boss, damage reductions.<br>
 - <b>Cumulative Damage:</b> can be enabled to check damage at certain points during a rotation.<br>
- - ab
-## Builder<br>
+
+## Builder
 - <b>Initial Tick:</b> this setting will define the first tick of your current rotation when the "Blank" template is selected.<br>
 - <b>Initial Adrenaline:</b> defines the starting adrenaline.<br>
 - <b>Ring of Vigour:</b> returns 10% adrenaline after an ultimate. Additionally, special attacks require 90% of the original adrenaline cost.
