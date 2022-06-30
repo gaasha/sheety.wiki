@@ -26,7 +26,9 @@ When ticks are red it means that damage is nulled on that tick. This can be due 
 ![image](https://user-images.githubusercontent.com/66143569/176777833-5993e2fb-0816-4a96-887a-2a3b8747d009.png) 
 <br>
 
-### Third Column: Rotation
+### Third and Fourth Columns: Rotation and Images
 This is where you input your rotation. Colour references will appear to the left, showing when certain abilities are active.These abilities are:<br>
 ![image](https://user-images.githubusercontent.com/66143569/176779287-71c810a9-ba62-4b0c-94bd-9f0ed18e31fc.png)<br>
-For example in the first image of this page Zerk was highlighted and an orange highlight appeared on the left side, showing the duration of Zerk.
+In this image `Zerk` is highlighted and an orange highlight appeared on the left side, showing the duration of Zerk.<br>
+This also happens the `Renewal` and `GBarge` timers.<br>
+![image](https://user-images.githubusercontent.com/66143569/176779804-91e48f55-9874-4eb4-aacb-5a2eb81bb699.png)<br>
