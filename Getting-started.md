@@ -21,6 +21,7 @@ This column will display time. It can be Ticks (if the checkbox is enabled) or S
 References can be changed in the `Reference Editor` tab of the sheet.<br>
 They can show useful information such as a mechanic starting (for example: Vorago's Reflect) or notes needed for that tick.<br>
 The Editor also changes the first tick of that reference, damage reductions and allows you to add notes to every tick. 
-<img src="https://user-images.githubusercontent.com/66143569/176777833-5993e2fb-0816-4a96-887a-2a3b8747d009.png" style="float:left;"> When ticks are red it means that damage is nulled on that tick. This can be due to a mechanic preventing damage or a phase transition.
 
-![image](https://user-images.githubusercontent.com/66143569/176777833-5993e2fb-0816-4a96-887a-2a3b8747d009.png) When ticks are red it means that damage is nulled on that tick. This can be due to a mechanic preventing damage or a phase transition.
+When ticks are red it means that damage is nulled on that tick. This can be due to a mechanic preventing damage or a phase transition.
+![image](https://user-images.githubusercontent.com/66143569/176777833-5993e2fb-0816-4a96-887a-2a3b8747d009.png) 
+<br>
