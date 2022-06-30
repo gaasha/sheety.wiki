@@ -4,8 +4,8 @@
 * [User manual][usermanual]
 
 # My menu
-- [Home][home]
-- [Technical documentation][techdocs]
+* [Home][home]
+* [Technical documentation][techdocs]
 * [User manual][usermanual]
 
 # My menu
