@@ -7,4 +7,4 @@ This Wiki will serve as documentation for the tool and will give information abo
 There are many ways to make a rotation. You can combine abilities and check if the adrenaline works out or try something specific and fix it until it works.<br>
 If you are new to spreadsheet rotations, we recommend you enable the setting "Next Ability Highlight" which will show when an ability is done, for example in the case of channeled abilities.<br>
 To make your first rotation you may try to map already existing rotations from PvME.<br>
-![e](https://i.imgur.com/0zByDjY.gif)
+![e](https://imgur.com/kG9KxEE.gif)
