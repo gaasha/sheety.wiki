@@ -32,31 +32,31 @@
 
 ## Invention perks
     These perks go from Rank 0 to 4 except for Planted Feet.
-- <img src=""https://runescape.wiki/images/thumb/Energising.png/25px-Energising.png?c1d4c"" width="20" height="20"> <b>Energising:</b> diminishes the ability damage of Slice, Piercing Shot, and Wrack in return for increased adrenaline production
-- <img src=" "https://runescape.wiki/images/thumb/Invigorating.png/25px-Invigorating.png?a7f1c"" width="20" height="20"> <b>Invigorating:</b> provides increased adrenaline gain with auto-attacks
-- <img src=""https://runescape.wiki/images/thumb/Caroming.png/25px-Caroming.png?3cbe9"" width="20" height="20"> <b>Caroming:</b> causes the Chain and Ricochet (and their Greater ability variants) to hit 1 additional target per rank
-- <img src=""https://runescape.wiki/images/Planted_Feet.png?09708"" width="20" height="20"> <b>Planted Feet:</b> increases the duration of the Sunshine and Death's Swiftness by 25%
+- <img src="https://runescape.wiki/images/thumb/Energising.png/25px-Energising.png?c1d4c" width="20" height="20"> <b>Energising:</b> diminishes the ability damage of Slice, Piercing Shot, and Wrack in return for increased adrenaline production
+- <img src=" "https://runescape.wiki/images/thumb/Invigorating.png/25px-Invigorating.png?a7f1c" width="20" height="20"> <b>Invigorating:</b> provides increased adrenaline gain with auto-attacks
+- <img src="https://runescape.wiki/images/thumb/Caroming.png/25px-Caroming.png?3cbe9" width="20" height="20"> <b>Caroming:</b> causes the Chain and Ricochet (and their Greater ability variants) to hit 1 additional target per rank
+- <img src="https://runescape.wiki/images/Planted_Feet.png?09708" width="20" height="20"> <b>Planted Feet:</b> increases the duration of the Sunshine and Death's Swiftness by 25%
 
 ## Archaeology relics
 - <img src="index(Database!A607:A613,match(AD25,Database!B607:B613,0" width="20" height="20"> <b>Extra relic:</b> this setting only affects the Monolith Energy for relic planning purposes. Available options:
   - Font of Life, Berserker's Fury, Shadow's Grace, Blessing of Het, Death Ward, Luck of the Dwarves, Persistent Rage
-- <img src=""https://runescape.wiki/images/thumb/Fury_of_the_Small.png/40px-Fury_of_the_Small.png?c5827"" width="20" height="20"> <b>Fury of the Small:</b> all basic abilities give an extra 1%
-- <img src=""https://runescape.wiki/images/thumb/Heightened_Senses.png/40px-Heightened_Senses.png?426d6"" width="20" height="20"> <b>Heightened Senses:</b> your max adrenaline goes from 100% → 110%
-- <img src=""https://runescape.wiki/images/thumb/Conservation_of_Energy.png/40px-Conservation_of_Energy.png?0854b"" width="20" height="20"> <b>Conservation of Energy:</b> regain 10% adrenaline after using an ultimate ability. This stacks with other effects
+- <img src="https://runescape.wiki/images/thumb/Fury_of_the_Small.png/40px-Fury_of_the_Small.png?c5827" width="20" height="20"> <b>Fury of the Small:</b> all basic abilities give an extra 1%
+- <img src="https://runescape.wiki/images/thumb/Heightened_Senses.png/40px-Heightened_Senses.png?426d6" width="20" height="20"> <b>Heightened Senses:</b> your max adrenaline goes from 100% → 110%
+- <img src="https://runescape.wiki/images/thumb/Conservation_of_Energy.png/40px-Conservation_of_Energy.png?0854b" width="20" height="20"> <b>Conservation of Energy:</b> regain 10% adrenaline after using an ultimate ability. This stacks with other effects
 
 ## Other<br>
-- <img src="IMAGE("https://runescape.wiki/images/Igneous_Kal-Zuk.png?4eec1"" width="20" height="20"> <b>Igneous Capes:</b> enables the respective effects for Overpower/Omnipower/Deadshot
-- <img src=""https://runescape.wiki/images/Dark_Shard_of_Leng.png?c05f2"" width="20" height="20"> <b>Leng Set bonus:</b> Hurricane and Destroy no longer share cooldown
-- <img src=""https://runescape.wiki/images/Kerapac%27s_wrist_wraps.png?382df"" width="20" height="20"> <b>Kerapac's wrist wraps:</b> using `Dragon Breath` before `Combust` will give it 25% more damage and hit in one ticke
-- <img src=""https://runescape.wiki/images/Masterwork_Spear_of_Annihilation.png?48a1a"" width="20" height="20"> <b>Masterwork Spear:</b> melee damage over time abilities (bleeds) have their duration extended. Does not affect Greater Barge DoT
-- <img src=""https://runescape.wiki/images/Jaws_of_the_Abyss.png?9f17a"" width="20" height="20"> <b>Jaws of the Abyss:</b> gives 2% additional adrenaline on each damaging basic melee ability per bleed active on the target
-- <img src=""https://cdn.discordapp.com/emojis/636409607564296204.png?v1"" width="20" height="20"> <b>SGB: NPC size:</b> damage for SGB depends on the NPC size. Damage is stored for 3x3, 4x4, 5x5 and 5x5 blocking SGB
-- <img src=""https://runescape.wiki/images/Zamorak_chathead.png?24977"" width="20" height="20"> <b>Herald of Chaos:</b> set effect for the Vestments of havoc armour
+- <img src="IMAGE("https://runescape.wiki/images/Igneous_Kal-Zuk.png?4eec1" width="20" height="20"> <b>Igneous Capes:</b> enables the respective effects for Overpower/Omnipower/Deadshot
+- <img src="https://runescape.wiki/images/Dark_Shard_of_Leng.png?c05f2" width="20" height="20"> <b>Leng Set bonus:</b> Hurricane and Destroy no longer share cooldown
+- <img src="https://runescape.wiki/images/Kerapac%27s_wrist_wraps.png?382df" width="20" height="20"> <b>Kerapac's wrist wraps:</b> using `Dragon Breath` before `Combust` will give it 25% more damage and hit in one ticke
+- <img src="https://runescape.wiki/images/Masterwork_Spear_of_Annihilation.png?48a1a" width="20" height="20"> <b>Masterwork Spear:</b> melee damage over time abilities (bleeds) have their duration extended. Does not affect Greater Barge DoT
+- <img src="https://runescape.wiki/images/Jaws_of_the_Abyss.png?9f17a" width="20" height="20"> <b>Jaws of the Abyss:</b> gives 2% additional adrenaline on each damaging basic melee ability per bleed active on the target
+- <img src="https://cdn.discordapp.com/emojis/636409607564296204.png?v1" width="20" height="20"> <b>SGB: NPC size:</b> damage for SGB depends on the NPC size. Damage is stored for 3x3, 4x4, 5x5 and 5x5 blocking SGB
+- <img src="https://runescape.wiki/images/Zamorak_chathead.png?24977" width="20" height="20"> <b>Herald of Chaos:</b> set effect for the Vestments of havoc armour
   - 2 pieces: using an ultimate ability returns 15% adrenaline over 18s. If the effect is already active you get 20% instantly
   - 3 pieces: the duration of Berserk is extended by six seconds (10t)
   - 4 pieces: the player's maximum adrenaline is increased by 20%. This stacks with other relics and effects
-- <img src=""https://runescape.wiki/images/Sunshine.png?fb074"" width="20" height="20"> <b>Greater Sunshine:</b> unlocks the Planted Feet effect without needing the perk (does not stack)
-- <img src=""https://runescape.wiki/images/Death%27s_Swiftness.png?2621f"" width="20" height="20"> <b>Greater Death's Swiftness:</b> unlocks the Planted Feet effect without needing the perk (does not stack)
+- <img src="https://runescape.wiki/images/Sunshine.png?fb074" width="20" height="20"> <b>Greater Sunshine:</b> unlocks the Planted Feet effect without needing the perk (does not stack)
+- <img src="https://runescape.wiki/images/Death%27s_Swiftness.png?2621f" width="20" height="20"> <b>Greater Death's Swiftness:</b> unlocks the Planted Feet effect without needing the perk (does not stack)
 
 ## Export/Import<br>
     These options are related to exporting rotations to another spreadsheet.
