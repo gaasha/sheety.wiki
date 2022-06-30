@@ -8,7 +8,7 @@
       - Imagine you add a script that messes up your whole data because it wasn't verified. This doesn't happen in Sheety because scripts are made only for this tool
 - You __must enable scripts__ to access the full features of Sheety
 - After the first time, you won't get any more warnings and can run scripts freely
-If this explanation wasn't enough, you can visit the Google's Developers site for more information: <https://developers.google.com/apps-script/guides/client-verification>
+If this explanation wasn't enough, you can visit [Google's Developers](https://developers.google.com/apps-script/guides/client-verification) site for more information
 
 ## Damage modifiers (Vulnerability, damage reductions)
 - All available damage modifiers can be found in your settings
@@ -16,7 +16,7 @@ If this explanation wasn't enough, you can visit the Google's Developers site fo
 - To change boss-related damage reductions you can go to the *Reference Editor* tab and edit/create a reference
 - Sheety's damage comes from a pre-stored database and we assume some settings like perks, armour and weapons to consume less resources
 
-For the full list of settings go to **Ability Damage Maths**: <https://docs.google.com/spreadsheets/d/1dqGWf8SAQZs-Iagg8Qn27r0OoqzWSytLgWxYTv9vud4>
+For the full list of settings go to **<https://docs.google.com/spreadsheets/d/1dqGWf8SAQZs-Iagg8Qn27r0OoqzWSytLgWxYTv9vud4>**: 
 
 ## My abilities aren't affecting calculations
 - Within your copy, go to the tab called Abilities and find the ability you want to use
