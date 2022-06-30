@@ -3,9 +3,8 @@ An unverified app is an app or Apps Script that requests a sensitive or restrict
 Users of unverified apps might get warnings based on the OAuth scopes used. This is to protect users and their data from deceptive apps.<br>
 This pop-up exists because scripts will change how your sheet works (loading times, timers, saving information within the sheet, etc.) and it is a default warning for all scripts.
  - You must enable scripts to access the full features of Sheety<br>
- - After the first time, you won't get any more warnings and can run scripts freely
+ - After the first time, you won't get any more warnings for that version and can run scripts freely
 
-Our scripts are completely safe to use because they were made for the purposes of Sheety.
 If you are not satisfied with this explanation, we invite you to consult the following official sources from Google's Developers site:
  - [OAuth Client Verification](https://developers.google.com/apps-script/guides/client-verification)
  - [Unverified apps](https://support.google.com/cloud/answer/7454865)
