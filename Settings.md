@@ -2,7 +2,7 @@
 - <b>Rotation Name:</b> if you save a rotation it will use the sheet name.<br>
 - <b>Combat style:</b> changes some damage calculations (for example SGB).<br>
 - <b>Template:</b> the Reference Editor can be used to store templates. These define text references, starting tick, boss, damage reductions.<br>
-- <b>Cumulative Damage:</b> can be enabled to check damage at certain points during a rotation.<br>
+- <b>Cumulative Damage:</b> can be enabled to check damage at certain points during a rotation.
 
 ## Builder
 - <b>Initial Tick:</b> this setting will define the first tick of your current rotation when the "Blank" template is selected.<br>
