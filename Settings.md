@@ -12,7 +12,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• Both / Warped Gem: saves adrenaline after using ultimates and special attacks<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• Specials: only saves adrenaline after using special attacks<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;• Ultimates: only saves adrenaline after ultimates<br>
-⬥ <b>Next Ability highlight:</b> highlights the next cell you can use after casting an ability.br>
+⬥ <b>Next Ability highlight:</b> highlights the next cell you can use after casting an ability.<br>
 <br>
         ## Damage
 ⬥ <b>Reprisal:</b> Reprisal damage (capping at 10,000).<br>
