@@ -11,7 +11,7 @@ Welcome to the Sheety wiki!
 Sheety is a rotation builder for RuneScape 3.<br>
 This Wiki will serve as documentation for the tool and will give information about Sheety's features and how to use them.
 
-- [![Latest version]()][sheety]
+- [Latest version][sheety]
 - <b>File</b> → <b>Make a Copy</b>
 - Don't request edit permissions!
 
