@@ -22,11 +22,4 @@ References can be changed in the `Reference Editor` tab of the sheet.<br>
 They can show useful information such as a mechanic starting (when Vorago is about to Reflect) or a note is needed for that tick.
 The Editor also changes the first tick of that reference, damage reductions and allows you to add notes to every tick. 
 
-<img src="https://imgur.com/vyeD2gv.png" style="float:left;"> <img src="https://user-images.githubusercontent.com/66143569/176776929-2228c47d-f565-41cf-a643-ae6ab0ba325a.png" style="float:left;">
-teeeeeeeeeeeeeeeeeeeeeext
-
-
-
-
-![References:](https://imgur.com/vyeD2gv.png) ![image](https://user-images.githubusercontent.com/66143569/176776929-2228c47d-f565-41cf-a643-ae6ab0ba325a.png) teeeeeeeeeeeeeeeeeeeeeext
-
+![image](https://user-images.githubusercontent.com/66143569/176777833-5993e2fb-0816-4a96-887a-2a3b8747d009.png)
