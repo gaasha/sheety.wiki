@@ -12,13 +12,13 @@ If you are not satisfied with this explanation, we invite you to consult the fol
 
 ## Their utility
 
- -  <b>Generate Data</b>
+ - <b>Generate Data</b>
 This script will load sheet names in your destination sheet (the link provied by you in AC37).<br>
 
- -  <b>Damage</b>
+ - <b>Damage</b>
 Damage is being updated all the time. This script is working in the background without needing to enable it.<br>
 
- -  <b>Rotations</b>
+ - <b>Rotations</b>
   - Save: overwrite an already existing Rotation slot<br>
   - Load: load one of the stored Rotations<br>
   - Delete: delete the selected Rotation slot<br>
