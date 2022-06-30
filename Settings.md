@@ -49,8 +49,8 @@
   - 2 pieces: using an ultimate ability (melee or defensive) returns 15% adrenaline over 18 seconds. If the effect is already active you get 20% instantly
   - 3 pieces: the duration of Berserk is extended by six seconds (10t)
   - 4 pieces: the player's maximum adrenaline is increased by 20%. This stacks with other relics and effects
-- <b>Greater Sunshine:</b> unlocks the Planted Feet effect without needing the perk. It does not stack with the Invention Perk
-- <b>Greater Death's Swiftness:</b> unlocks the Planted Feet effect without needing the perk. It does not stack with the Invention Perk
+- <b>Greater Sunshine:</b> unlocks the Planted Feet effect without needing the perk (does not stack)
+- <b>Greater Death's Swiftness:</b> unlocks the Planted Feet effect without needing the perk (does not stack)
 
 ## Export destination / Import location<br>
     These options are related to exporting rotations to another spreadsheet.
