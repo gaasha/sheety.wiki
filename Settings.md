@@ -8,22 +8,22 @@
 - <b>Initial Tick:</b> this setting will define the first tick of your current rotation when the "Blank" template is selected
 - <b>Initial Adrenaline:</b> defines the starting adrenaline
 - <b>Ring of Vigour:</b> returns 10% adrenaline after an ultimate. Additionally, special attacks require 90% of the original adrenaline cost
-  - None: Does not save adrenaline
-  - Both / Warped Gem: saves adrenaline after using ultimates and special attacks
-  - Specials: only saves adrenaline after using special attacks
-  - Ultimates: only saves adrenaline after ultimates
+   - None: Does not save adrenaline
+   - Both / Warped Gem: saves adrenaline after using ultimates and special attacks
+   - Specials: only saves adrenaline after using special attacks
+   - Ultimates: only saves adrenaline after ultimates
 - <b>Next Ability highlight:</b> highlights the next cell you can use after casting an ability.
 
 ## Damage<br>
 - <b>Reprisal:</b> Reprisal damage (capping at 10,000).<br>
 - <b>Shatter:</b> Shatter damage.<br>
 - <b>Damage preset:</b> Sheety uses pre-stored damage to avoid losing resources to damage calculations. Some presets exist by default, but you can import your own damage settings. This feature is explained in the features section. Default presets:<br>
- - None: no aura<br>
- - Mahjrarrat aura<br>
- - Inspiration: successful attacks fill an extra 0.5% adrenaline<br>
- - Berserker: applies damage bonus for all zerk auras.<br>
- - Berserker + Smoke Cloud: same as the previous preset but with Smoke Cloud enabled<br>
- - Supreme Invigorate: 10% adrenaline will be maintained after using an Ultimate (stacks with Ring of Vigour and Conservation of Energy)<br>
+  - None: no aura<br>
+  - Mahjrarrat aura<br>
+  - Inspiration: successful attacks fill an extra 0.5% adrenaline<br>
+  - Berserker: applies damage bonus for all zerk auras.<br>
+  - Berserker + Smoke Cloud: same as the previous preset but with Smoke Cloud enabled<br>
+  - Supreme Invigorate: 10% adrenaline will be maintained after using an Ultimate (stacks with Ring of Vigour and Conservation of Energy)<br>
 
 ## Invention perks<br>
 - <b>Energising (Ranks 0-4):</b> diminishes the ability damage of Slice, Piercing Shot, and Wrack (and Wrack and Ruin) in return for increased adrenaline production<br>
@@ -33,7 +33,7 @@
 
 ## Archaeology relics<br>
 - <b>Extra relic:</b> this setting only affects the Monolith Energy for relic planning purposes. Available options:<br>
- - Font of Life, Berserker's Fury, Shadow's Grace, Blessing of Het, Death Ward, Luck of the Dwarves, Persistent Rage<br>
+  - Font of Life, Berserker's Fury, Shadow's Grace, Blessing of Het, Death Ward, Luck of the Dwarves, Persistent Rage<br>
 - <b>Fury of the Small:</b> all basic abilities give an extra 1%.<br>
 - <b>Heightened Senses:</b> your max adrenaline goes from 100% → 110%.<br>
 - <b>Conservation of Energy:</b> regain 10% adrenaline after using an ultimate ability. This stacks with other effects.<br>
@@ -46,9 +46,9 @@
 - <b>Jaws of the Abyss:</b> gives the player 2% additional adrenaline for each damaging basic melee ability per bleed damage over time on the target.<br>
 - <b>SGB: NPC size:</b> damage for SGB depends on the NPC size. Damage is stored for 3x3, 4x4, 5x5 and 5x5 blocking SGB.<br>
 - <b>Herald of Chaos:</b> set effect for the Vestments of havoc armour.<br>
- - 2 pieces: using an ultimate ability (melee or defensive) returns 15% adrenaline over 18 seconds. If the effect is already active you get 20% instantly<br>
- - 3 pieces: the duration of Berserk is extended by six seconds (10t)<br>
- - 4 pieces: the player's maximum adrenaline is increased by 20%. This stacks with other relics and effects<br>
+  - 2 pieces: using an ultimate ability (melee or defensive) returns 15% adrenaline over 18 seconds. If the effect is already active you get 20% instantly<br>
+  - 3 pieces: the duration of Berserk is extended by six seconds (10t)<br>
+  - 4 pieces: the player's maximum adrenaline is increased by 20%. This stacks with other relics and effects<br>
 - <b>Greater Sunshine:</b> unlocks the Planted Feet effect without needing the perk. It does not stack with the Invention Perk.<br>
 - <b>Greater Death's Swiftness:</b> unlocks the Planted Feet effect without needing the perk. It does not stack with the Invention Perk.<br>
 
@@ -57,4 +57,4 @@
 - <b>Spreadsheet Link:</b> this is the destination spreadsheet, where the rotation is going to be exported.<br>
 - <b>Sheet name:</b> select the 'sheet name' (tab) within the selected spreadsheet.<br>
 - <b>Copy to cell:</b> the rotation is going to be exported to this cell. It's recommended to start the first export on A1<br>
- - The export cell is automatically updated with the next recommended cell after a successful export<br>
+  - The export cell is automatically updated with the next recommended cell after a successful export<br>
