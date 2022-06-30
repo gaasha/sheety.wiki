@@ -38,14 +38,14 @@
 - <img src="https://runescape.wiki/images/Planted_Feet.png?09708" width="20" height="20"> <b>Planted Feet:</b> increases the duration of the Sunshine and Death's Swiftness by 25%
 
 ## Archaeology relics
-- <img src="index(Database!A607:A613,match(AD25,Database!B607:B613,0" width="20" height="20"> <b>Extra relic:</b> this setting only affects the Monolith Energy for relic planning purposes. Available options:
+- <img src="https://runescape.wiki/images/thumb/Archaeology-icon.png/21px-Archaeology-icon.png?48b2f" width="20" height="20"> <b>Extra relic:</b> this setting only affects the Monolith Energy for relic planning purposes. Available options:
   - Font of Life, Berserker's Fury, Shadow's Grace, Blessing of Het, Death Ward, Luck of the Dwarves, Persistent Rage
 - <img src="https://runescape.wiki/images/thumb/Fury_of_the_Small.png/40px-Fury_of_the_Small.png?c5827" width="20" height="20"> <b>Fury of the Small:</b> all basic abilities give an extra 1%
 - <img src="https://runescape.wiki/images/thumb/Heightened_Senses.png/40px-Heightened_Senses.png?426d6" width="20" height="20"> <b>Heightened Senses:</b> your max adrenaline goes from 100% → 110%
 - <img src="https://runescape.wiki/images/thumb/Conservation_of_Energy.png/40px-Conservation_of_Energy.png?0854b" width="20" height="20"> <b>Conservation of Energy:</b> regain 10% adrenaline after using an ultimate ability. This stacks with other effects
 
 ## Other<br>
-- <img src="IMAGE("https://runescape.wiki/images/Igneous_Kal-Zuk.png?4eec1" width="20" height="20"> <b>Igneous Capes:</b> enables the respective effects for Overpower/Omnipower/Deadshot
+- <img src="https://runescape.wiki/images/Igneous_Kal-Zuk.png?4eec1" width="20" height="20"> <b>Igneous Capes:</b> enables the respective effects for Overpower/Omnipower/Deadshot
 - <img src="https://runescape.wiki/images/Dark_Shard_of_Leng.png?c05f2" width="20" height="20"> <b>Leng Set bonus:</b> Hurricane and Destroy no longer share cooldown
 - <img src="https://runescape.wiki/images/Kerapac%27s_wrist_wraps.png?382df" width="20" height="20"> <b>Kerapac's wrist wraps:</b> using `Dragon Breath` before `Combust` will give it 25% more damage and hit in one ticke
 - <img src="https://runescape.wiki/images/Masterwork_Spear_of_Annihilation.png?48a1a" width="20" height="20"> <b>Masterwork Spear:</b> melee damage over time abilities (bleeds) have their duration extended. Does not affect Greater Barge DoT
