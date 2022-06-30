@@ -13,6 +13,7 @@ Up to 5 abilities can be used every tick, and they have to be separated with ` +
 
 ## The Builder
 Each column has a different use and a checkmark <img src="https://imgur.com/xi0u2IE.png" height="20" width="20"> that works as a toggle for its feature.<br>
+You may disable these checkboxes to improve the performance and loading times of the sheet.<br>
 
 ### First Column: Ticks
 This column will display time. It can be Ticks (if the checkbox is enabled) or Seconds (if it is disabled).
@@ -33,3 +34,7 @@ In this image `Zerk` is highlighted and an orange highlight appeared on the left
 This also happens the `Renewal` and `GBarge` timers.<br>
 Images will appear next to the rotation (right side) to show each ability.<br><br>
 ![image](https://user-images.githubusercontent.com/66143569/176779804-91e48f55-9874-4eb4-aacb-5a2eb81bb699.png)<br>
+
+### Fifth and Sixth Columns: Adrenaline and Damage calculations
+Adrenaline is based on a priority system, where the adrenaline is calculated for every new input on that tick. This is to prevent adrenaline overflow.<br>
+Damage calculations come from [Ability Damage Maths](https://docs.google.com/spreadsheets/d/1dqGWf8SAQZs-Iagg8Qn27r0OoqzWSytLgWxYTv9vud4) in the form of pre-stored calculations. This is done to save resources in both sheets.
