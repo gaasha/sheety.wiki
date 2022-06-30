@@ -12,7 +12,7 @@
 ## Builder
 - <b>Initial Tick:</b> this setting will define the first tick of your current rotation when the "Blank" template is selected
 - <b>Initial Adrenaline:</b> defines the starting adrenaline
-- <img src="https://runescape.wiki/images/Ring_of_vigour.png?7aa51" width="26.32" height="20"> <b>Ring of Vigour:</b> returns 10% adrenaline after an ultimate. Special attacks return 10% of the original adrenaline cost
+- <img src="https://runescape.wiki/images/Ring_of_vigour.png?7aa51" width="13.16" height="10"> <b>Ring of Vigour:</b> returns 10% adrenaline after an ultimate. Special attacks return 10% of the original adrenaline cost
   - None: Does not save adrenaline
   - Both / Warped Gem: saves adrenaline after using ultimates and special attacks
   - Specials: only saves adrenaline after using special attacks
