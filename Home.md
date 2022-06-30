@@ -8,5 +8,8 @@ There are many ways to make a rotation. You can combine abilities and check if t
 If you are new to making rotations, enable the `Next Ability Highlight` setting to see when to cancel channeled abilities.<br>
 To make your first rotation you may try to map already existing rotations from PvME.<br><br>
 <img src="https://imgur.com/LkraBzl.png"><br>
-Up to 5 abilities can be used every tick, and they have to be separated like ` + `:
+Up to 5 abilities can be used every tick, and they have to be separated with ` + `:
 - `vuln + assault + escape` 
+
+## The Builder
+Each column has a different use and a checkmark <img src="https://i.imgur.com/jV3fZZf.png" height="20" width="20"><br>
