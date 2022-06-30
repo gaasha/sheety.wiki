@@ -5,7 +5,7 @@ Features can be requested in the Discord Server.
 - Add "stall" after the ability that you want to stall (for example, Hammer stall)
 - Then use "vuln" where you want to release it
 - Cooldowns are applied on the tick you cast the ability<br>
-<img src="https://i.imgur.com/VEHpLi6.png" style="float:right;">
+<img src="https://i.imgur.com/VEHpLi6.png">
 
 ## Incite Fear / Exsanguinate stacks
 - To enable them, you must cast the spell
@@ -17,7 +17,7 @@ You will lose all stacks after some time has passed of not upkeeping them.
 You may switch spells during your rotation. Whatever spell you use to 4taa doesn't affect this.
 <b>Wrack and Ruin</b> will be activated automatically once you hit 12 stacks and will reset stacks when used.
 Wrack and Ruin also activates the <b>Combust+2</b> effect.<br>
-<img src="https://i.imgur.com/YYWGfsm.png" style="float:left;">
+<img src="https://i.imgur.com/YYWGfsm.png">
 
 ## Assigning Adrenaline
 - Use + x adre.  For example: decimate + 20 adre
@@ -29,7 +29,7 @@ Wrack and Ruin also activates the <b>Combust+2</b> effect.<br>
 
 Other ways of assigning adrenaline are with Hydrix or Impatient procs.
 There's also Deathspore and Relentless effects available.<br>
-<img src="https://i.imgur.com/m0e1nar.png" style="float:right;">
+<img src="https://i.imgur.com/m0e1nar.png">
 
 ## Deathspore arrows
 - The effect works for any special, threshold or ultimate casted with a Ranged weapon (5 stacks are assumed)
@@ -38,7 +38,7 @@ There's also Deathspore and Relentless effects available.<br>
 
 This includes Defensives and HP abilities as long as the ability is casted with a mh Ranged weapon.
 The effect assumes that the ability that triggers it (in this case, grico) will also apply the last missing stack(s).<br>
-<img src="https://i.imgur.com/mEKcTkT.png" style="float:left;">
+<img src="https://i.imgur.com/mEKcTkT.png">
 
    ## Relentless
 - Add relentless after an ability to reduce its adrenaline cost to 0
@@ -46,7 +46,7 @@ The effect assumes that the ability that triggers it (in this case, grico) will 
 
 Relentless is RNG and it's not recommended to make rotations with it.
 Depending on Relentless procs when making a rotation is not recommended.<br>
-<img src="https://i.imgur.com/gIImlbu.png" style="float:right;">
+<img src="https://i.imgur.com/gIImlbu.png">
 
 ## Losing Target and Target Cycle
 - Use the <b>Lose Target</b> ability to stop losing/gaining adrenaline when using abilities
@@ -55,7 +55,7 @@ Depending on Relentless procs when making a rotation is not recommended.<br>
 
 This has applications where you have to lose combat during an encounter. For example, to use Sunshine, or because you have to cast Detonate.
 Losing target stops you from gaining additional adrenaline.<br>
-<img src="https://i.imgur.com/xlBmRjJ.png" style="float:left;">
+<img src="https://i.imgur.com/xlBmRjJ.png">
 
 ## Dummy and Nulling ticks
 - You can null ticks to avoid adding damage on those ticks
@@ -64,7 +64,7 @@ Losing target stops you from gaining additional adrenaline.<br>
 
 This has applications where you have to lose combat during an encounter. For example, to use Sunshine, or because you have to cast Detonate.
 Losing target stops you from gaining additional adrenaline.<br>
-<img src="https://i.imgur.com/dAzwyvK.png" style="float:right;" width="500" height="260">
+<img src="https://i.imgur.com/dAzwyvK.png" width="500" height="260">
 
 ## Reference Editor
 - The Reference Editor allows the user to create templates for boss
@@ -140,4 +140,4 @@ Some notable settings:
   - Smoke Cloud	Not active
   - Ripper demon	0.00%
   - Berserker's Fury	0.00%<br>
-    <img src="https://i.imgur.com/GsD7A6f.png" style="float:left;">
+    <img src="https://i.imgur.com/GsD7A6f.png">
