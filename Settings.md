@@ -22,7 +22,7 @@
 ## Damage<br>
 - <b>Reprisal:</b> Reprisal damage (capping at 10,000)
 - <b>Shatter:</b> Shatter damage
-- <b>Damage preset:</b> Sheety uses pre-stored damage to avoid losing resources to damage calculations. Some presets exist by default, but you can import your own damage settings. This feature is explained in the features section. Default presets:
+- <b>Damage preset:</b> Sheety uses pre-stored damage to avoid losing resources to damage calculations. Some presets exist by default, but you can import your own damage settings (this is further explained in the features section). Default presets:
   - None: no aura
   - Mahjrarrat aura
   - Inspiration: successful attacks fill an extra 0.5% adrenaline
