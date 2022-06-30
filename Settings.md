@@ -31,7 +31,7 @@
   - Supreme Invigorate: 10% adrenaline will be maintained after using an Ultimate (stacks with Ring of Vigour and Conservation of Energy)
 
 ## Invention perks
-    These perks go from Rank 0 to 4.
+    These perks go from Rank 0 to 4 except for Planted Feet.
 - <b>Energising:</b> diminishes the ability damage of Slice, Piercing Shot, and Wrack in return for increased adrenaline production
 - <b>Invigorating:</b> provides increased adrenaline gain with auto-attacks
 - <b>Caroming:</b> causes the Chain and Ricochet (and their Greater ability variants) to hit 1 additional target per rank
