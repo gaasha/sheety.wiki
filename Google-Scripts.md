@@ -1,4 +1,3 @@
-    <h2>About Scripts</h2>
 ## Google's Warning Message
 An unverified app is an app or Apps Script that requests a sensitive or restricted OAuth scope, but hasn't gone through the Google verification process.<br>
 Users of unverified apps might get warnings based on the OAuth scopes used. This is to protect users and their data from deceptive apps.<br>
