@@ -27,7 +27,6 @@ When ticks are red it means that damage is nulled on that tick. This can be due 
 <br>
 
 ### Third Column: Rotation
-This is where you input your rotation. Colour references will appear to the left, showing when certain abilities are active.<br>
-These abilities are:
+This is where you input your rotation. Colour references will appear to the left, showing when certain abilities are active.These abilities are:<br>
 ![image](https://user-images.githubusercontent.com/66143569/176779287-71c810a9-ba62-4b0c-94bd-9f0ed18e31fc.png)<br>
 For example in the first image of this page Zerk was highlighted and an orange highlight appeared on the left side, showing the duration of Zerk.
