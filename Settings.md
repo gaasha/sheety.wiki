@@ -6,7 +6,7 @@
 
 ## Builder
 - <b>Initial Tick:</b> this setting will define the first tick of your current rotation when the "Blank" template is selected
-- <b>Initial Adrenaline:</b> defines the starting adrenaline.<br>
+- <b>Initial Adrenaline:</b> defines the starting adrenaline
 - <b>Ring of Vigour:</b> returns 10% adrenaline after an ultimate. Additionally, special attacks require 90% of the original adrenaline cost
  - None: Does not save adrenaline
  - Both / Warped Gem: saves adrenaline after using ultimates and special attacks
