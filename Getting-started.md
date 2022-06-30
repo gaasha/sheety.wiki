@@ -37,4 +37,4 @@ Images will appear next to the rotation (right side) to show each ability.<br><b
 
 ### Fifth and Sixth Columns: Adrenaline and Damage calculations
 Adrenaline is based on a priority system, where the adrenaline is calculated for every new input on that tick. This is to prevent adrenaline overflow.<br>
-Damage calculations come from [Ability Damage Maths](https://docs.google.com/spreadsheets/d/1dqGWf8SAQZs-Iagg8Qn27r0OoqzWSytLgWxYTv9vud4) in the form of pre-stored calculations. This is done to save resources in both sheets.
+Damage calculations come from [Ability Damage Maths](https://docs.google.com/spreadsheets/d/1dqGWf8SAQZs-Iagg8Qn27r0OoqzWSytLgWxYTv9vud4) in the form of pre-stored calculations to save resources in both sheets.
