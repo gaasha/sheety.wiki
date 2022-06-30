@@ -1,4 +1,4 @@
-### Template
+## Template
 ⬥ <b>Rotation Name:</b> if you save a rotation it will use the sheet name.<br>
 ⬥ <b>Combat style:</b> changes some damage calculations (for example SGB).<br>
 ⬥ <b>Template:</b> the Reference Editor can be used to store templates. These define text references, starting tick, boss, damage reductions.<br>
