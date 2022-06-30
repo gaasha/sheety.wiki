@@ -5,6 +5,6 @@ This Wiki will serve as documentation for the tool and will give information abo
 
 ## Making your first rotation
 There are many ways to make a rotation. You can combine abilities and check if the adrenaline works out or try something specific and fix it until it works.<br>
-If you are new to making rotations, enable the `Next Ability Highlight` setting which will show when to cancel channeled abilities.<br>
+If you are new to making rotations, enable the `Next Ability Highlight` setting to see when to cancel channeled abilities.<br>
 To make your first rotation you may try to map already existing rotations from PvME.<br><br>
-<img src="https://imgur.com/QXWRxDv.png">
+<img src="https://imgur.com/LkraBzl.png">
