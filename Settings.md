@@ -31,7 +31,7 @@
   - Supreme Invigorate: 10% adrenaline will be maintained after using an Ultimate (stacks with Ring of Vigour and Conservation of Energy)
 
 ## Invention perks
-    These perks go from Rank 0 to 4 except for Planted Feet.
+    These perks go from Rank 0 to 4 except for Planted Feet. `test`
 - <b>Energising:</b> diminishes the ability damage of Slice, Piercing Shot, and Wrack in return for increased adrenaline production
 - <b>Invigorating:</b> provides increased adrenaline gain with auto-attacks
 - <b>Caroming:</b> causes the Chain and Ricochet (and their Greater ability variants) to hit 1 additional target per rank
@@ -47,12 +47,12 @@
 ## Other<br>
 - <b>Igneous Capes:</b> enables the respective effects for Overpower/Omnipower/Deadshot
 - <b>Leng Set bonus:</b> Hurricane and Destroy no longer share cooldown
-- <b>Kerapac's wrist wraps:</b> using Dragon Breath before Combust will give it 25% more damage and hit in one tick. Works with walked damage
+- <b>Kerapac's wrist wraps:</b> using `Dragon Breath` before `Combust` will give it 25% more damage and hit in one ticke
 - <b>Masterwork Spear:</b> melee damage over time abilities (bleeds) have their duration extended. Does not affect Greater Barge damage over time
 - <b>Jaws of the Abyss:</b> gives the player 2% additional adrenaline for each damaging basic melee ability per bleed damage over time on the target
 - <b>SGB: NPC size:</b> damage for SGB depends on the NPC size. Damage is stored for 3x3, 4x4, 5x5 and 5x5 blocking SGB
 - <b>Herald of Chaos:</b> set effect for the Vestments of havoc armour
-  - 2 pieces: using an ultimate ability returns 15% adrenaline over 18 seconds. If the effect is already active you get 20% instantly
+  - 2 pieces: using an ultimate ability returns 15% adrenaline over 18s. If the effect is already active you get 20% instantly
   - 3 pieces: the duration of Berserk is extended by six seconds (10t)
   - 4 pieces: the player's maximum adrenaline is increased by 20%. This stacks with other relics and effects
 - <b>Greater Sunshine:</b> unlocks the Planted Feet effect without needing the perk (does not stack)
