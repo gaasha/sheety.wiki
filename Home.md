@@ -1,7 +1,22 @@
+<p align="center">
+  
+  <p align="center">
+    <img src="https://i.imgur.com/Dlaubpx.png" alt="Logo" width="450" height="187.5">
+  <br>
+      <sub align="center">By gasha#3656</sub>
+  </p>
+
 Welcome to the Sheety wiki!
 
 Sheety is a rotation builder for RuneScape 3.<br>
 This Wiki will serve as documentation for the tool and will give information about Sheety's features and how to use them.
+
+- [Latest version](https://docs.google.com/spreadsheets/d/1Qw1_P1EHgwnehXWLbQQNoUi1QgfKOSpa5wiNA6eN0zE)
+- <b>File</b> → <b>Make a Copy</b>
+- Don't request edit permissions!
+
+[![Discord](https://user-images.githubusercontent.com/5113962/116616080-e2a0ee80-a944-11eb-8c1f-b838233b29d5.png)][discord]
+<br>
 
 ## Making your first rotation
 There are many ways to make a rotation. You can combine abilities and check if the adrenaline works out or try something specific and fix it until it works.<br>
