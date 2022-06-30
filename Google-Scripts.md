@@ -13,9 +13,9 @@ If you are not satisfied with this explanation, we invite you to consult the fol
 ## Their utility
 
  - Generate Data
-This script will load sheet names in the destination sheet provided by the user in the settings
+  - This script will load sheet names in the destination sheet provided by the user in the settings
  - <b>Damage</b>
-Damage is being updated all the time. This script is working in the background without needing to enable it<br>
+  - Damage is being updated all the time. This script is working in the background without needing to enable it<br>
  - Rotations
   - Save: overwrite an already existing Rotation slot
   - Load: load one of the stored Rotations
