@@ -31,4 +31,5 @@ This is where you input your rotation. Colour references will appear to the left
 ![image](https://user-images.githubusercontent.com/66143569/176779287-71c810a9-ba62-4b0c-94bd-9f0ed18e31fc.png)<br>
 In this image `Zerk` is highlighted and an orange highlight appeared on the left side, showing the duration of Zerk.<br>
 This also happens the `Renewal` and `GBarge` timers.<br>
+Images will appear next to the rotation (right side) to show each ability.<br><br>
 ![image](https://user-images.githubusercontent.com/66143569/176779804-91e48f55-9874-4eb4-aacb-5a2eb81bb699.png)<br>
