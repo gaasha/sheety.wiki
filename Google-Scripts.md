@@ -20,7 +20,7 @@ If you are not satisfied with this explanation, we invite you to consult the fol
   - Load: load one of the stored Rotations
   - Delete: delete the selected Rotation slot
   - Create: save your Rotation in a new slot
-  - Export: export your Rotation to another spreadsheet<br>
+  - Export: export your Rotation to another spreadsheet<br><br><br><br>
 - <b>Other</b>
   - Import Data: import Rotations and References from a previous version
   - Settings: click below to hide/show your settings
