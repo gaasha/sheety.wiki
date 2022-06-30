@@ -13,7 +13,7 @@ If you are not satisfied with this explanation, we invite you to consult the fol
 ## Their utility
 
  - <b>Generate Data</b>
-This script will load sheet names in your destination sheet (the link provied by you in AC37)
+This script will load sheet names in the destination sheet provided by the user in the settings
 
  - <b>Damage</b>
 Damage is being updated all the time. This script is working in the background without needing to enable it
