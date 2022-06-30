@@ -13,7 +13,7 @@
  - Specials: only saves adrenaline after using special attacks<br>
  - Ultimates: only saves adrenaline after ultimates<br>
 - <b>Next Ability highlight:</b> highlights the next cell you can use after casting an ability.<br>
-<br>
+
 ## Damage<br>
 - <b>Reprisal:</b> Reprisal damage (capping at 10,000).<br>
 - <b>Shatter:</b> Shatter damage.<br>
@@ -24,20 +24,20 @@
  - Berserker: applies damage bonus for all zerk auras.<br>
  - Berserker + Smoke Cloud: same as the previous preset but with Smoke Cloud enabled<br>
  - Supreme Invigorate: 10% adrenaline will be maintained after using an Ultimate (stacks with Ring of Vigour and Conservation of Energy)<br>
-<br>
+
 ## Invention perks<br>
 - <b>Energising (Ranks 0-4):</b> diminishes the ability damage of Slice, Piercing Shot, and Wrack (and Wrack and Ruin) in return for increased adrenaline production<br>
 - <b>Invigorating (Ranks 0-4):</b> provides increased adrenaline gain with auto-attacks<br>
 - <b>Caroming (Ranks 0-4):</b> causes the Chain, Ricochet, Greater Chain, and Greater Ricochet abilities to hit 1 additional target per rank<br>
 - <b>Planted Feet:</b> increases the duration of the Sunshine and Death's Swiftness by 25%<br>
-<br>
+
 ## Archaeology relics<br>
 - <b>Extra relic:</b> this setting only affects the Monolith Energy for relic planning purposes. Available options:<br>
  - Font of Life, Berserker's Fury, Shadow's Grace, Blessing of Het, Death Ward, Luck of the Dwarves, Persistent Rage<br>
 - <b>Fury of the Small:</b> all basic abilities give an extra 1%.<br>
 - <b>Heightened Senses:</b> your max adrenaline goes from 100% → 110%.<br>
 - <b>Conservation of Energy:</b> regain 10% adrenaline after using an ultimate ability. This stacks with other effects.<br>
-<br>
+
 ## Other<br>
 - <b>Igneous Capes:</b> enables the respective effects for Overpower/Omnipower/Deadshot.<br>
 - <b>Leng Set bonus:</b> Hurricane and Destroy no longer share cooldown.<br>
@@ -51,7 +51,7 @@
  - 4 pieces: the player's maximum adrenaline is increased by 20%. This stacks with other relics and effects<br>
 - <b>Greater Sunshine:</b> unlocks the Planted Feet effect without needing the perk. It does not stack with the Invention Perk.<br>
 - <b>Greater Death's Swiftness:</b> unlocks the Planted Feet effect without needing the perk. It does not stack with the Invention Perk.<br>
-<br>
+
 ## Export destination / Import location<br>
         These options are related to exporting rotations to be showcased on another spreadsheet.<br>
 - <b>Spreadsheet Link:</b> this is the destination spreadsheet, where the rotation is going to be exported.<br>
