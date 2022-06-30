@@ -8,11 +8,11 @@
 - <b>Initial Tick:</b> this setting will define the first tick of your current rotation when the "Blank" template is selected.<br>
 - <b>Initial Adrenaline:</b> defines the starting adrenaline.<br>
 - <b>Ring of Vigour:</b> returns 10% adrenaline after an ultimate. Additionally, special attacks require 90% of the original adrenaline cost.
- - None: Does not save adrenaline<br>
- - Both / Warped Gem: saves adrenaline after using ultimates and special attacks<br>
- - Specials: only saves adrenaline after using special attacks<br>
- - Ultimates: only saves adrenaline after ultimates<br>
-- <b>Next Ability highlight:</b> highlights the next cell you can use after casting an ability.<br>
+ - None: Does not save adrenaline
+ - Both / Warped Gem: saves adrenaline after using ultimates and special attacks
+ - Specials: only saves adrenaline after using special attacks
+ - Ultimates: only saves adrenaline after ultimates
+- <b>Next Ability highlight:</b> highlights the next cell you can use after casting an ability.
 
 ## Damage<br>
 - <b>Reprisal:</b> Reprisal damage (capping at 10,000).<br>
