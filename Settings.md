@@ -53,7 +53,7 @@
 - <b>Greater Death's Swiftness:</b> unlocks the Planted Feet effect without needing the perk. It does not stack with the Invention Perk
 
 ## Export destination / Import location<br>
-   These options are related to exporting rotations to be showcased on another spreadsheet
+    These options are related to exporting rotations to be showcased on another spreadsheet
 - <b>Spreadsheet Link:</b> this is the destination spreadsheet, where the rotation is going to be exported
 - <b>Sheet name:</b> select the 'sheet name' (tab) within the selected spreadsheet
 - <b>Copy to cell:</b> the rotation is going to be exported to this cell. It's recommended to start the first export on A1
