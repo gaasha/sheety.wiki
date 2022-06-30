@@ -5,7 +5,7 @@
 
 ## Scripts return an error: Google hasn’t verified this app
 - Scripts are not dangerous. This pop-up exists because scripts will change how your sheet works. It's a default message for all scripts
-      - Imagine you add a script that messes up your whole data because it wasn't verified. This doesn't happen in Sheety because scripts are made only for this tool
+  - Imagine you add a script that messes up your whole data because it wasn't verified. This doesn't happen in Sheety because scripts are made only for this tool
 - You __must enable scripts__ to access the full features of Sheety
 - After the first time, you won't get any more warnings and can run scripts freely
 If this explanation wasn't enough, you can visit [Google's Developers](https://developers.google.com/apps-script/guides/client-verification) site for more information
@@ -24,6 +24,6 @@ For the full list of settings go to [Ability Damage Maths](https://docs.google.c
 - You may change the name of abilities in that same tab for your own convenience
 
 ## Why are Ticks red
-- This happens when a tick is nulled. This means damage doesn't affect that tick
-      - This can be achieved with the use of the Reference Editor and templates. Useful for damage reduction like Vorago's reflect mechanic
+This happens when a tick is nulled. This means damage doesn't affect that tick
+- This can be achieved with the use of the Reference Editor and templates. Useful for damage reduction like Vorago's reflect mechanic
 - Within Sheety settings, look for <b>Template</b> and set it to <b>Blank</b>
