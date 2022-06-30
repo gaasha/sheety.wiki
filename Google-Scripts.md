@@ -11,6 +11,22 @@ If you are not satisfied with this explanation, we invite you to consult the fol
  - [Unverified apps](https://support.google.com/cloud/answer/7454865)
 
 ## Their utility
-
- - Generate Data
+ - <b>Generate Data</b>
   - This script will load sheet names in the destination sheet provided by the user in the settings
+ - <b>Damage</b>
+  - Damage is being updated all the time. This script is working in the background without needing to enable it<br>
+ - <b>Rotations</b>
+  - Save: overwrite an already existing Rotation slot
+  - Load: load one of the stored Rotations
+  - Delete: delete the selected Rotation slot
+  - Create: save your Rotation in a new slot
+  - Export: export your Rotation to another spreadsheet
+ - <b>Other</b>
+  - Import Data: import Rotations and References from a previous version
+  - Settings: click below to hide/show your settings
+  - Clear: clears your current rotation to start over
+ - <b>References</b>
+  - Save: overwrite an already existing Reference slot
+  - Load: load one of the stored References
+  - Delete: delete the selected Reference slot
+  - Create: save your References in a new slot
