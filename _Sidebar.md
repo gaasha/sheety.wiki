@@ -5,7 +5,7 @@
 
 # My menu
 - [Home][home]
-  - [Technical documentation][techdocs]
+- [Technical documentation][techdocs]
 * [User manual][usermanual]
 
 # My menu
