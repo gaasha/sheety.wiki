@@ -31,9 +31,10 @@
   - Supreme Invigorate: 10% adrenaline will be maintained after using an Ultimate (stacks with Ring of Vigour and Conservation of Energy)
 
 ## Invention perks
-- <b>Energising (Ranks 0-4):</b> diminishes the ability damage of Slice, Piercing Shot, and Wrack (and Wrack and Ruin) in return for increased adrenaline production
-- <b>Invigorating (Ranks 0-4):</b> provides increased adrenaline gain with auto-attacks
-- <b>Caroming (Ranks 0-4):</b> causes the Chain, Ricochet, Greater Chain, and Greater Ricochet abilities to hit 1 additional target per rank
+    These perks go from Rank 0 to 4.
+- <b>Energising:</b> diminishes the ability damage of Slice, Piercing Shot, and Wrack in return for increased adrenaline production
+- <b>Invigorating:</b> provides increased adrenaline gain with auto-attacks
+- <b>Caroming:</b> causes the Chain and Ricochet (and their Greater ability variants) to hit 1 additional target per rank
 - <b>Planted Feet:</b> increases the duration of the Sunshine and Death's Swiftness by 25%
 
 ## Archaeology relics
