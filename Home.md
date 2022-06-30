@@ -12,4 +12,4 @@ Up to 5 abilities can be used every tick, and they have to be separated with ` +
 - `vuln + assault + escape` 
 
 ## The Builder
-Each column has a different use and a checkmark <img src="https://i.imgur.com/jV3fZZf.png" height="20" width="20"><br>
+Each column has a different use and a checkmark <img src="https://imgur.com/xi0u2IE.png" height="20" width="20"> that works as a toggle for its feature.<br>
