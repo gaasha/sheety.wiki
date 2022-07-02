@@ -62,4 +62,4 @@ Displays when an ability comes off cooldown so it can be used again.<br><br>
 ![image](https://user-images.githubusercontent.com/66143569/176781441-9a944bbc-7e13-477a-8642-4d27b8cbfe24.png)
 
 [discord]: https://discord.gg/8WG7bR58QE
-[sheety]: https://docs.google.com/spreadsheets/d/1Qw1_P1EHgwnehXWLbQQNoUi1QgfKOSpa5wiNA6eN0zE
+[sheety]: https://docs.google.com/spreadsheets/d/1Am5H_fiy1xuYxTkUXPXIlLy72fTagC6SGnbbV07ED40
