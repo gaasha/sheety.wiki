@@ -59,8 +59,8 @@
   - 2 pieces: using an ultimate ability returns 15% adrenaline over 18s. If the effect is already active you get 20% instantly
   - 3 pieces: the duration of Berserk is extended by six seconds (10t)
   - 4 pieces: the player's maximum adrenaline is increased by 20%. This stacks with other relics and effects
-- <img src="https://runescape.wiki/images/Sunshine.png?fb074" width="20" height="20"> <b>Greater Sunshine:</b> unlocks the Planted Feet effect without needing the perk (does not stack)
-- <img src="https://runescape.wiki/images/Death%27s_Swiftness.png?2621f" width="20" height="20"> <b>Greater Death's Swiftness:</b> unlocks the Planted Feet effect without needing the perk (does not stack)
+- <img src="https://runescape.wiki/images/Greater_Sunshine.png?ac8be" width="20" height="20"> <b>Greater Sunshine:</b> unlocks the Planted Feet effect without needing the perk (does not stack)
+- <img src="https://runescape.wiki/images/Greater_Death%27s_Swiftness.png?87c14" width="20" height="20"> <b>Greater Death's Swiftness:</b> unlocks the Planted Feet effect without needing the perk (does not stack)
 
 ## Export/Import<br>
     These options are related to exporting rotations to another spreadsheet.
