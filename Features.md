@@ -97,6 +97,7 @@ This effect stacks with Natural Instinct and can be toggled in the Settings.<br>
   - Use `Equip GOP` and then Havoc or Smash
   - To stop using the GOP effect, use `Unequip GOP`
 
+Each passive is boosted (+6% and +5% respectively) if the `Enchantment of agony (GOP)` setting is enabled.
 This effect has an equipped and unequipped instance like the Abyssal scourge.<br>
 <img src="https://i.imgur.com/zcvFh41.png">
 
