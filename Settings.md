@@ -50,6 +50,7 @@
 - <img src="https://runescape.wiki/images/Kerapac%27s_wrist_wraps.png?382df" width="20" height="20"> <b>Kerapac's wrist wraps:</b>
   - Increases damage of next attack by an additional +6% (10 -> 16) and bleed damage by an additional +5% (20 -> 25)
 - <img src="https://runescape.wiki/images/Gloves_of_passage.png?120df" width="20" height="20"> <b>Enchantment of agony (GOP):</b>
+  - Not active: the effect will not be enabled
   - No enchantment: using `Dragon Breath` before `Combust` will give it 25% more damage and hit in one tick
   - Enchantment of flames: same effect but it's boosted by 40% instead
 - <img src="https://runescape.wiki/images/Masterwork_Spear_of_Annihilation.png?48a1a" width="20" height="20"> <b>Masterwork Spear:</b> melee bleed abilities have their durations extended. Does not affect GBarge damage over time
