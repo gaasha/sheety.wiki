@@ -16,7 +16,7 @@
 [![Discord](https://user-images.githubusercontent.com/5113962/116616080-e2a0ee80-a944-11eb-8c1f-b838233b29d5.png)][discord]
 
 ## Change log
-List of notable changes for each version of Sheety: [CHANGELOG](CHANGELOG.md).
+List of notable changes for each version of Sheety: [CHANGELOG](https://github.com/gaasha/sheety/blob/main/CHANGELOG.md).
 <br>
 
 ## Making your first rotation
