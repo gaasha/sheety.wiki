@@ -32,4 +32,4 @@ If you are not satisfied with this explanation, we invite you to consult the fol
   - Save: overwrite an already existing Reference slot
   - Load: load one of the stored References
   - Delete: delete the selected Reference slot
-  - Create: save your References in a new slot
+  - Add: save your References in a new slot
