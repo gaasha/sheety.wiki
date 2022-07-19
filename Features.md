@@ -133,6 +133,12 @@ This effect has an equipped and unequipped instance like the Abyssal scourge.<br
 - After a certain amount of time of not upkeeping stacks with the selected spell/arrow, stacks will be cleared<br>
 <img src="https://imgur.com/4UqZKV8.png">
 
+## Vestments of havoc armuour
+Depending on the amount of pieces equipped there is a new effect.
+This feature allows you to change the amount of pieces equipped at any given time.
+- Use `Havoc Xp` to change the amount of pieces, can range from 0-4<br>
+<img src="https://imgur.com/LcWMBnf.png">
+
 ## Damage presets [NOT ENABLED IN THIS VERSION]
 - This feature allows you can change your damage settings (perks, armour, weapon tier)
 - Make a copy of <a href="https://docs.google.com/spreadsheets/d/1dqGWf8SAQZs-Iagg8Qn27r0OoqzWSytLgWxYTv9vud4" style="color:#a4c2f4;"><b>Ability Damage Maths</b></a>
