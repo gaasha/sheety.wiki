@@ -34,6 +34,13 @@ Up to 5 abilities can be used every tick, and they have to be separated with ` +
 Each column has a different use and a checkmark <img src="https://imgur.com/xi0u2IE.png" height="20" width="20"> that works as a toggle for its feature.<br>
 You may disable these checkboxes to improve the performance and loading times of the sheet.<br>
 
+### Performance tips
+For better performance disable all chekboxes shown in the following images.<br>
+With that you can make your rotation by checking the adrenaline and once you are done you may re-enable damage, colours and images.<br>
+The performance of the sheet depends on a lot of factors: how fast is your PC, how much traffic is the sheet receiving and how complex is your rotation<br>
+![image](https://imgur.com/YsLfMsg.png) 
+![image](https://imgur.com/GjtUp38.png) 
+
 ### First Column: Ticks
 This column will display time. It can be Ticks (if the checkbox is enabled) or Seconds (if it is disabled).
 
