@@ -146,7 +146,7 @@ This feature allows you to change the amount of pieces equipped at any given tim
 - Choose a preset name and then use the <b>Import Damage</b> script to store the preset
 - Once you are done, the preset will appear in the Sheety tab (settings: Damage Presets)
 
-Some notable settings:
+
   - Vulnerability: Always active
   - Smoke Cloud: Not active
   - Ripper demon: 0.00%
