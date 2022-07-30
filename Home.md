@@ -36,7 +36,8 @@ You may disable these checkboxes to improve the performance and loading times of
 
 ### Performance tips
 For better performance disable all chekboxes shown in the following images.<br>
-You can work on your rotation just with the adrenaline enabled and once you are done you may re-enable damage, colours and images.<br>
+You can work on your rotation with only the adrenaline enabled.<br>
+Once you are done you may re-enable damage, colours and images.<br>
 Google Sheets performance depends on a lot of factors, for example:
 - How powerful is your PC
 - How much traffic the sheet is receiving
