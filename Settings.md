@@ -66,7 +66,12 @@
 ## Export/Import<br>
     These options are related to exporting rotations to another spreadsheet.
     This can be used to showcase rotations on the same page.
-- <b>Spreadsheet Link:</b> this is the destination spreadsheet, where the rotation is going to be exported
-- <b>Sheet name:</b> select the 'sheet name' (tab) within the selected spreadsheet
+
+- <b>Spreadsheet Link:</b> this is used to Import Data (rotations, references) from a previous version of Sheety
+  - Once the link is provided you may use the `Import Data` button to begin the process
+  - Selecting a sheet name or cell destination is not required
+- <b>Sheet name:</b> is the tab destination tab for your Exports
+  - All rotations will be exported within your copy of Sheety, in a new tab which you must create and name
+  - Create a new tab and then click on `Generate Data`, then select the new sheet
 - <b>Copy to cell:</b> the rotation is going to be exported to this cell. It's recommended to start the first export on A1
   - The export cell is automatically updated with the next recommended cell after a successful export
