@@ -74,6 +74,7 @@ This column will allow you to equip/unequip gear, weapons, ammo and spells for a
 Select the item you want to swap and it will remain active until you unequip it or equip something else in that same slot.
 - If you have a spell auto-casted and use ammo they will not cancel each other
 - If you have a head piece equipped and then use a weapon swap they will not cancel each other, and so on
+![image](https://imgur.com/WTYesfT.png)
 
 ### Eighth Column: Errors
 Errors will be shown for diverse reasons such as: needing to use Limitless, wrong ability name, insufficient adrenaline, casting abilities under their required adrenaline, GCD errors, cooldowns and so on.
