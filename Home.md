@@ -69,9 +69,15 @@ Images will appear next to the rotation (right side) to show each ability. There
 Adrenaline is based on a priority system, where the adrenaline is calculated for every new input on that tick to prevent adrenaline overflow.<br>
 Damage calculations come from [Ability Damage Maths](https://docs.google.com/spreadsheets/d/1dqGWf8SAQZs-Iagg8Qn27r0OoqzWSytLgWxYTv9vud4) in the form of pre-stored calculations to save resources in both sheets.
 
-### Seventh Columns: Errors
+### Seventh Columns: Swaps
+This column will allow you to equip/unequip gear, weapons, ammo and spells for a certain period of time and then removing them when needed.<br>
+Select the item you want to swap and it will remain active until you unequip it or equip something else in that same slot.
+- If you have a spell auto-casted and use ammo they will not cancel each other
+- If you have a head piece equipped and then use a weapon swap they will not cancel each other, and so on
+
+### Eighth Column: Errors
 Errors will be shown for diverse reasons such as: needing to use Limitless, wrong ability name, insufficient adrenaline, casting abilities under their required adrenaline, GCD errors, cooldowns and so on.
 
-### Eighth Column: Cooldown Tracker
+### Ninth Column: Cooldown Tracker
 Displays when an ability comes off cooldown so it can be used again.<br><br>
 ![image](https://user-images.githubusercontent.com/66143569/176781441-9a944bbc-7e13-477a-8642-4d27b8cbfe24.png)
