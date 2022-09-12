@@ -144,7 +144,7 @@ This feature allows you to change the amount of pieces equipped at any given tim
 - Make a copy of <a href="https://docs.google.com/spreadsheets/d/1dqGWf8SAQZs-Iagg8Qn27r0OoqzWSytLgWxYTv9vud4" style="color:#a4c2f4;"><b>Ability Damage Maths</b></a>
 - You can change your settings and then paste your copy link in the Sheety tab
 - Choose a preset name and then use the <b>Import Damage</b> script to store the preset
-- Once you are done, the preset will appear in the Sheety tab (settings: Damage Presets)
+- Once you are done, the preset will appear in the Sheety tab (settings: Damage preset)
 
 Some notable settings:
 - Vulnerability: Always active
