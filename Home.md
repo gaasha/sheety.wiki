@@ -75,7 +75,7 @@ Select the item you want to swap and it will remain active until you unequip it 
 - If you have a spell auto-casted and use ammo they will not cancel each other
 - If you have a head piece equipped and then use a weapon swap they will not cancel each other, and so on
 <br>
-![image](https://imgur.com/WTYesfT.png)<br>
+![image](https://i.imgur.com/WTYesfT.png)<br>
 
 ### Eighth Column: Errors
 Errors will be shown for diverse reasons such as: needing to use Limitless, wrong ability name, insufficient adrenaline, casting abilities under their required adrenaline, GCD errors, cooldowns and so on.
