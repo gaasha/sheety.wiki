@@ -18,7 +18,7 @@ You may switch spells during your rotation. Whatever spell you use to 4taa does 
 `Wrackruin` (Wrack and Ruin) will be available automatically once you hit 12 stacks and will reset stacks when used.
 Wrack and Ruin also activates the `Combust+2` effect.<br>
 Frost surge will also activate every time you hit 5 stacks when it is not on cooldown.<br>
-<img src="https://imgur.com/1TrsJ1F">
+<img src="https://imgur.com/1TrsJ1F.png">
 
 ## Assigning Adrenaline
 - Use + x adre.  For example: decimate + 20 adre
