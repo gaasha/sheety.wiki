@@ -8,16 +8,17 @@ Features can be requested in the Discord Server.
 <img src="https://i.imgur.com/VEHpLi6.png">
 
 ## Incite Fear / Exsanguinate stacks
-- To enable them, you must cast the spell
-- After that, your abilities will build stacks depending on the active spell
+- To enable them, you must enabled the spell in the Swaps column
+- After that your abilities will build stacks depending on the active spell
   - Incite Fear: will discount adrenaline from `Tsunami`
   - Exsanguinate: gives extra damage to Basic abilities according to the amount of stacks<br>
 
 You will lose all stacks after some time has passed of not upkeeping them.
-You may switch spells during your rotation. Whatever spell you use to 4taa doesn't affect this.
+You may switch spells during your rotation. Whatever spell you use to 4taa does not affect this.<br>
 `Wrackruin` (Wrack and Ruin) will be available automatically once you hit 12 stacks and will reset stacks when used.
 Wrack and Ruin also activates the `Combust+2` effect.<br>
-<img src="https://i.imgur.com/YYWGfsm.png">
+Frost surge will also activate every time you hit 5 stacks when it is not on cooldown.<br>
+<img src="https://imgur.com/1TrsJ1F">
 
 ## Assigning Adrenaline
 - Use + x adre.  For example: decimate + 20 adre
