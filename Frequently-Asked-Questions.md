@@ -7,7 +7,8 @@
 - Scripts are not dangerous. This pop-up exists because scripts will change how your sheet works. It's a default message for all scripts
   - Imagine you add a script that messes up your whole data because it wasn't verified. This doesn't happen in Sheety because scripts are made only for this tool
 - You <b>must enable scripts</b> to access the full features of Sheety
-- After the first time, you won't get any more warnings and can run scripts freely
+- This warning only appears the first time a script is used on a sheet. This means you will only need to enable them once per version
+
 If this explanation wasn't enough, you can visit [Google's Developers](https://developers.google.com/apps-script/guides/client-verification) site for more information
 
 ## Why is my damage not updating?
