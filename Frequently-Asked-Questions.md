@@ -10,6 +10,11 @@
 - After the first time, you won't get any more warnings and can run scripts freely
 If this explanation wasn't enough, you can visit [Google's Developers](https://developers.google.com/apps-script/guides/client-verification) site for more information
 
+## Why is my damage not updating?
+- Damage is only calculated every time you use the 'Damage Calculations' script
+- It was designed this way to reduce their impact on the sheet's speed and performance
+- After you are done writing a rotation you can use this script and damage will update accordingly
+
 ## Damage modifiers (Vulnerability, damage reductions)
 - All available damage modifiers can be found in your settings
 - Some modifiers like Vulnerability are enabled by default and at all times
