@@ -26,7 +26,7 @@
   - <img src="https://runescape.wiki/images/Aura_slot.png?d0e45" width="20" height="20"> None: no aura
   - <img src="https://runescape.wiki/images/Mahjarrat_aura.png?7a63c" width="20" height="20"> Mahjrarrat aura
   - <img src="https://runescape.wiki/images/Inspiration_aura.png?df265" width="20" height="20"> Inspiration: successful attacks fill an extra 0.5% adrenaline
-  - <img src="https://runescape.wiki/images/Berserker_aura.png?e658d" width="20" height="20"> Berserker: applies damage bonus for all zerk auras
+  - <img src="https://runescape.wiki/images/Berserker_aura.png?e658d" width="20" height="20"> Berserker: applies damage bonus for the respective aura (Maniacal, Reckless, Berserker)
   - <img src="https://runescape.wiki/images/Berserker_aura.png?e658d" width="20" height="20"> Berserker + Smoke Cloud: same as the previous preset but with Smoke Cloud enabled
   - <img src="https://runescape.wiki/images/Berserker_aura.png?e658d" width="20" height="20"> Supreme Invigorate: 10% adrenaline will be maintained after using an ultimate (stacks with Vigour and CoE)
 
