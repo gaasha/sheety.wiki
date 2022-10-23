@@ -85,8 +85,8 @@ This feature becomes more helpful when the behaviour of a boss is known or if tr
 
 ## Jaws of the Abyss / Abyssal scourge
 - Jaws of the Abyss grant extra adrenaline on melee basics while bleeds (Dismember, Slaughter, Blood Tendrils and Fragmentation shot) are active    
-  - Use `Equip Scourge` to gain parasite stacks, which also add a stack to the Jaws while they are active
-  - To stop using the scourge effect, use `Unequip Scourge`
+  - Equip the whip in the swaps column to gain parasite stacks, which also add a stack to the Jaws while they are active
+  - To stop using the scourge effect equip other melee weapon in the swaps column
 
 This effect stacks with Natural Instinct and can be toggled in the Settings.<br>
 <img src="https://i.imgur.com/kEAuLNj.png">
@@ -95,8 +95,8 @@ This effect stacks with Natural Instinct and can be toggled in the Settings.<br>
 - Enduring Ruin passive effect: using Smash/Havoc causes the next attack to deal 10% extra damage    
   - Using a bleed during the effect will not grant the 10% buff to the next ability
 - The target also takes 20% additional damage from bleeds for ten seconds.
-  - Use `Equip GOP` and then Havoc or Smash
-  - To stop using the GOP effect, use `Unequip GOP`
+  - Equip the gloves in the swaps column and then use Havoc or Smash
+  - To stop using the GOP effect, equip other gloves in the swaps column
 
 Each passive is boosted (+6% and +5% respectively) if the `Enchantment of agony (GOP)` setting is enabled.<br>
 This effect has an equipped and unequipped instance like the Abyssal scourge.<br>
@@ -114,7 +114,7 @@ This effect has an equipped and unequipped instance like the Abyssal scourge.<br
 <img src="https://i.imgur.com/3GJfING.png">
 
 ## Wen and Ful Arrows
-- To use arrows you must equip them with `quiver Wen` or `quiver Ful`. To unequip use `unequip arrowname`.    
+- To use arrows you must equip them in the swaps column with `Wen` or `Ful`. To unequip them use any bolt.    
 - You must unequip the previous arrow before swapping to another one    
 - <b>Wen Arrows:</b>
   - All basic abilities generate a stack (max 15) of Icy Chill on hit
@@ -137,7 +137,7 @@ This effect has an equipped and unequipped instance like the Abyssal scourge.<br
 ## Vestments of havoc armuour
 Depending on the amount of pieces equipped there is a new effect.
 This feature allows you to change the amount of pieces equipped at any given time.
-- Use `Havoc Xp` to change the amount of pieces, can range from 0-4<br>
+- Select armour pieces in the swaps column. Can range from 0-4 (Helm, Top, Legs, Boots or Full set)<br>
 <img src="https://imgur.com/LcWMBnf.png">
 
 ## Damage presets [NOT ENABLED IN THIS VERSION]
