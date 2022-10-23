@@ -20,7 +20,8 @@
 - <b>Next Ability highlight:</b> highlights the next cell you can use after casting an ability
 
 ## Damage<br>
-    To retrieve damage use the 'Damage Calculations' script on the right side. This script will only run when you click it to avoid performance issues.
+    To retrieve damage use the 'Damage Calculations' script on the right side.
+    This script will only run when you click it to avoid performance issues.
 - <img src="https://cdn.discordapp.com/emojis/707318843743404102.png?v=1" width="20" height="20"> <b>Reprisal:</b> Reprisal damage (capping at 10,000)
 - <img src="https://cdn.discordapp.com/emojis/707318844359966865.png?v=1" width="20" height="20"> <b>Shatter:</b> Shatter damage
 - <img src="https://runescape.wiki/images/Aura_slot.png?d0e45" width="20" height="20"> <b>Damage preset:</b> Sheety uses pre-stored damage to avoid losing resources to damage calculations. Some presets exist by default, but you can import your own damage settings (this is further explained in the features section). Default presets:
