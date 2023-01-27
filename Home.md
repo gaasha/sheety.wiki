@@ -1,5 +1,5 @@
 [discord]: https://discord.gg/8WG7bR58QE
-[sheety]: https://docs.google.com/spreadsheets/d/1OBMEe1bwXCOXUELUh-M2fb9vXncXO9u5CH44Wz-X1wU
+[sheety]: https://docs.google.com/spreadsheets/d/1ZSCHp2HJnlikUvw2EFUruodM1Cbrm5sJbU9voC_MoQg
 
 <p align="center">
   
