@@ -13,9 +13,9 @@
 ## Sheety link
 - [Latest version][sheety]
 - <b>File</b> → <b>Make a Copy</b>
-- Don't request edit permissions!
+- Do not request edit permissions!
 
-![copy](https://imgur.com/vh687Qp.png)
+![copy](https://imgur.com/eh4A61J)
 
 ## Join our Discord
 [![Discord](https://user-images.githubusercontent.com/5113962/116616080-e2a0ee80-a944-11eb-8c1f-b838233b29d5.png)][discord]
