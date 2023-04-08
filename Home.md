@@ -1,6 +1,5 @@
 [discord]: https://discord.gg/8WG7bR58QE
-[sheety]: https://docs.google.com/spreadsheets/d/1u4or0453VkkrawTqoHin-inFXU9vKxnQFUVrv9wWrkQ
-
+[sheety]: https://docs.google.com/spreadsheets/d/16Xzt4Ty6ppDyHgXuduJ6pyJyvsez274tEYoZla_9Ogs
 
 <p align="center">
   
@@ -10,7 +9,6 @@
       <sub align="center">By gasha#3656</sub>
   </p>
 
-  
 ## Sheety link
 - [Latest version][sheety]
 - <b>File</b> → <b>Make a Copy</b>
