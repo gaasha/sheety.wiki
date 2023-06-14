@@ -1,6 +1,6 @@
 [discord]: https://discord.gg/8WG7bR58QE
-[sheety]: https://docs.google.com/spreadsheets/d/1zW4fhSBClc4OuJBDq6idFfqi0Nz2J8sRhfy5BqAbbck
-
+[sheety]: https://docs.google.com/spreadsheets/d/1HawPXJfSz5wip2VGX2Ac3zWefjEeWQzF_VAeIJYNz28	
+	
 <p align="center">
   
   <p align="center">
