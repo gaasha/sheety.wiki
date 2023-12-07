@@ -6,7 +6,7 @@
   <p align="center">
     <img src="https://i.imgur.com/Dlaubpx.png" alt="Logo" width="450" height="187.5">
   <br>
-      <sub align="center">By gasha#3656</sub>
+      <sub align="center">By gaasha</sub>
   </p>
 
 ## Sheety link
@@ -22,6 +22,9 @@
 ## Change log
 List of notable changes for each version of Sheety: [CHANGELOG](https://github.com/gaasha/sheety/blob/main/CHANGELOG.md).
 <br>
+
+## Outdated wiki
+Please note that this hasn't been update for at least 10 versions. Make sure to read the wiki still, though the column numbers mentioned below might not match.
 
 ## Making your first rotation
 There are many ways to make a rotation. You can combine abilities and check if the adrenaline works out or try something specific and fix it until it works.<br>
